@@ -1,0 +1,28 @@
+:root {
+    --color-fondo: rgb(142, 224, 241);
+    --color-texto: #333;
+    --fuente-principal: Arial, sans-serif;
+}
+
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+@media (max-width: 600px) {
+    :root {
+        --color-fondo: lightblue;
+    }
+
+    h1 {
+        color: darkred;
+    }
+}
